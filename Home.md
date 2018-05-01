@@ -1,5 +1,7 @@
 # Welcome to the Vagrant wiki!
-This wiki mainly covers instruction from installing Vagrant, VirtualBox, Working Directiry for vagrant, vagrantFile.
+------------------------------------------------------------------------
+## Purpose:
+This wiki mainly covers instruction from installing Vagrant, VirtualBox, Working Directory for Vagrant, VagrantFile etc
 ------------------------------------------------------------------------
 ## My Environments:
 ### Local Machine Overview:
