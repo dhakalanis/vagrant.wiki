@@ -1,7 +1,7 @@
 # Welcome to the Vagrant wiki!
 ------------------------------------------------------------------------
-## Purpose:
 This wiki mainly covers instruction from installing Vagrant, VirtualBox, Working Directory for Vagrant, VagrantFile etc
+
 ------------------------------------------------------------------------
 ## My Environments:
 ### Local Machine Overview:
@@ -23,13 +23,13 @@ Darwin DhakalCOmputerID 15.6.0 Darwin Kernel Version 15.6.0: Mon Aug 29 20:21:34
 DhakalComputerID:Vagrant DhakalUserID$
 ```
 ------------------------------------------------------------------------
-## Download and Install Vagrant and Virtual Box:
+### Download and Install Vagrant and Virtual Box:
 Download below on your machine (In my case i used MAC OS X)
 * Virtual Box: https://www.virtualbox.org/wiki/Downloads
 * Vagrant: https://www.vagrantup.com/downloads.html 
 ------------------------------------------------------------------------
 
-## Working Directory and VagrantFile.
+### Working Directory and VagrantFile.
 * Create a directory where you can initialize vagrant.
 * Perform “vagrant init” which will create “Vagrantfile”. This is the default file which needs editing so that we can configure it. This is created where you performed “vagrant init”
 
@@ -70,7 +70,7 @@ Vagrant.configure("2") do |config|
 end
 ```
 ------------------------------------------------------------------------
-## Vagrant Status, SSH Server
+### Vagrant Status, SSH Server
 
 ```
 DhakalComputerID:Vagrant DhakalUserID$ vagrant status
