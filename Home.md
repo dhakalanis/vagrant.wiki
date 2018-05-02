@@ -1,6 +1,8 @@
 # Welcome to the Vagrant wiki!
 ------------------------------------------------------------------------
-This wiki mainly covers instruction from installing Vagrant, VirtualBox, Working Directory for Vagrant, VagrantFile etc
+This wiki mainly covers instruction for installing Vagrant, VirtualBox, Working Directory for Vagrant, VagrantFile etc.
+
+The main goal of this wiki page is to help setup VirtualBox, Vagrant environment, create VMs(VirtualMachines), ssh to VMs.
 
 ------------------------------------------------------------------------
 ## My Environments:
@@ -27,18 +29,42 @@ DhakalComputerID:Vagrant DhakalUserID$
 Download below on your machine (In my case i used MAC OS X)
 * Virtual Box: https://www.virtualbox.org/wiki/Downloads
 * Vagrant: https://www.vagrantup.com/downloads.html 
+
+I'm using below versions. Below command is after installation:
+* VBOX:
+```
+DhakalComputerID:Vagrant DhakalUserID$ vboxmanage --version
+5.2.10r122088
+DhakalComputerID:Vagrant DhakalUserID$ 
+```
+* Vagrant:
+
+```
+DhakalComputerID:Vagrant DhakalUserID$ vagrant --version
+Vagrant 2.0.4
+DhakalComputerID:Vagrant DhakalUserID$
+```
+
+Helpful CLI:
+* https://www.virtualbox.org/manual/ch08.html
+* https://www.vagrantup.com/docs/cli/
+
 ------------------------------------------------------------------------
 
 ### Working Directory and VagrantFile.
 * Create a directory where you can initialize vagrant.
 * Perform “vagrant init” which will create “Vagrantfile”. This is the default file which needs editing so that we can configure it. This is created where you performed “vagrant init”
+Command: vagrant init
+This initializes the current directory to be a Vagrant environment by creating an initial Vagrantfile if one does not already exist.
 
 My working Directory is: 
 ```
 DhakalComputerID:Vagrant DhakalUserID$ pwd
 /Users/DhakalUserID/Documents/OneDrive - DhakalCompanyName/Work_Related/Common/Vagrant
+DhakalComputerID:Vagrant DhakalUserID$ ls | grep Vagrantfile
+Vagrantfile
 ```
-
+Once Vagrantfile is created, please go ahead and edit the file based on your requirements. I have edited the file so that it can create 2 VMs (dhakal and dhakalweb).
 Content of the VagrantFile (after edited):
 ```
 
@@ -70,8 +96,25 @@ Vagrant.configure("2") do |config|
 end
 ```
 ------------------------------------------------------------------------
-### Vagrant Status, SSH Server
+### Vagrant CLI (Vagrant Up, Status, SSH)
 
+* Command: vagrant up
+
+Once Vagrantfile has been edited, please perform "vagrant up". This command creates and configures guest machines according to your Vagrantfile.
+This is the single most important command in Vagrant, since it is how any Vagrant machine is created. Anyone using Vagrant must use this command on a day-to-day basis.
+
+* Command: vagrant status
+
+This will tell you the state of the machines Vagrant is managing.
+It is quite easy, especially once you get comfortable with Vagrant, to forget whether your Vagrant machine is 
+running, suspended, not created, etc. This command tells you the state of the underlying guest machine.
+
+* Command: vagrant ssh
+
+This will SSH into a running Vagrant machine and give you access to a shell.
+If a -- (two hyphens) are found on the command line, any arguments after this are passed directly into the ssh executable. This allows you to pass any arbitrary commands to do things such as reverse tunneling down into the ssh program.
+
+Examples of the vagrant cli on my environment based on my Vagrantfile.
 ```
 DhakalComputerID:Vagrant DhakalUserID$ vagrant status
 Current machine states:
@@ -111,4 +154,6 @@ vagrant@dhakal:~$ uname -a
 Linux dhakal 3.13.0-145-generic #194-Ubuntu SMP Thu Apr 5 15:20:44 UTC 2018 x86_64 x86_64 x86_64 GNU/Linux
 vagrant@dhakal:~$ 
 ```
+
+
 ------------------------------------------------------------------------
