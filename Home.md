@@ -20,7 +20,7 @@ All the steps and instructions are performed on my below local machine.
 
 ```
 DhakalComputerID:Vagrant DhakalUserID$ uname -a
-Darwin DhakalCOmputerID 15.6.0 Darwin Kernel Version 15.6.0: Mon Aug 29 20:21:34 PDT 2016; root:xnu-3248.60.11~1/RELEASE_X86_64 x86_64
+Darwin DhakalComputerID 15.6.0 Darwin Kernel Version 15.6.0: Mon Aug 29 20:21:34 PDT 2016; root:xnu-3248.60.11~1/RELEASE_X86_64 x86_64
 DhakalComputerID:Vagrant DhakalUserID$
 ```
 ------------------------------------------------------------------------
@@ -112,6 +112,7 @@ running, suspended, not created, etc. This command tells you the state of the un
 
 This will SSH into a running Vagrant machine and give you access to a shell.
 If a -- (two hyphens) are found on the command line, any arguments after this are passed directly into the ssh executable. This allows you to pass any arbitrary commands to do things such as reverse tunneling down into the ssh program.
+NOTE :: Default vagrant username / pwd: vagrant/vagrant)
 
 Examples of the vagrant cli on my environment based on my Vagrantfile.
 ```
@@ -125,7 +126,7 @@ This environment represents multiple VMs. The VMs are all listed
 above with their current state. For more information about a specific
 VM, run `vagrant status NAME`.
 
-DhakalCOmputerName:Vagrant DhakalUserID$ vagrant ssh dhakal
+DhakalComputerName:Vagrant DhakalUserID$ vagrant ssh dhakal
 Welcome to Ubuntu 14.04.5 LTS (GNU/Linux 3.13.0-145-generic x86_64)
 
  * Documentation:  https://help.ubuntu.com/
