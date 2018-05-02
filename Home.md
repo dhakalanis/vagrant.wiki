@@ -125,6 +125,7 @@ dhakalweb                 running (virtualbox)
 This environment represents multiple VMs. The VMs are all listed
 above with their current state. For more information about a specific
 VM, run `vagrant status NAME`.
+
 DhakalCOmputerName:Vagrant DhakalUserID$ vagrant ssh dhakal
 Welcome to Ubuntu 14.04.5 LTS (GNU/Linux 3.13.0-145-generic x86_64)
 
