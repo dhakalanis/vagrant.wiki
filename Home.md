@@ -5,8 +5,7 @@ This wiki mainly covers instruction for installing Vagrant, VirtualBox, Working 
 The main goal of this wiki page is to help setup VirtualBox, Vagrant environment, create VMs(VirtualMachines), ssh to VMs.
 
 ------------------------------------------------------------------------
-## My Environments:
-### Local Machine Overview:
+### My Environments (Local Machine Overview):
 All the steps and instructions are performed on my below local machine.
 * Model Name:	MacBook Pro
 * System Version:	OS X EL Capitan (10.11.6)
