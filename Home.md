@@ -3,7 +3,6 @@
 This wiki mainly covers instruction for installing Vagrant, VirtualBox, Working Directory for Vagrant, VagrantFile etc.
 
 The main goal of this wiki page is to help setup VirtualBox, Vagrant environment, create VMs(VirtualMachines), ssh to VMs.
-
 ------------------------------------------------------------------------
 ### My Environments (Local Machine Overview):
 All the steps and instructions are performed on my below local machine.
@@ -28,6 +27,8 @@ DhakalComputerID:Vagrant DhakalUserID$
 Download below on your machine (In my case i used MAC OS X)
 * Virtual Box: https://www.virtualbox.org/wiki/Downloads
 * Vagrant: https://www.vagrantup.com/downloads.html 
+
+#### VBOX:
 
 I'm using below versions. Below command is after installation:
 * VBOX:
