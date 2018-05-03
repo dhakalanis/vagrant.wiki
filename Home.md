@@ -157,6 +157,12 @@ dhakalweb                 running (virtualbox)
 This environment represents multiple VMs. The VMs are all listed
 above with their current state. For more information about a specific
 VM, run `vagrant status NAME`.
+
+DhakalComputerID:Vagrant DhakalUserID$ vboxmanage list vms
+"Vagrant_dhakal_1525207147017_85220" {a39c6ac3-3283-451a-a555-7bea8e03a6ba}
+"Vagrant_dhakalweb_1525207446201_32265" {032e22e5-c9bc-4aa0-a07c-bcaa50b45989}
+DhakalComputerID:Vagrant DhakalUserID$
+
 ```
 
 ![](https://github.com/dhakalanis/vagrant/blob/master/Images/VBOX_7.png)
