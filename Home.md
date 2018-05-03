@@ -29,7 +29,37 @@ Download below on your machine (In my case i used MAC OS X)
 * Vagrant: https://www.vagrantup.com/downloads.html 
 
 #### VBOX:
-![123](https://github.com/dhakalanis/vagrant/blob/master/Images/VBOX_1.png "TEST")
+
+![](https://github.com/dhakalanis/vagrant/blob/master/Images/VBOX_1.png))
+------------------------------------------------------------------------
+
+![](https://github.com/dhakalanis/vagrant/blob/master/Images/VBOX_2.png)
+------------------------------------------------------------------------
+
+![](https://github.com/dhakalanis/vagrant/blob/master/Images/VBOX_3.png)
+------------------------------------------------------------------------
+
+![](https://github.com/dhakalanis/vagrant/blob/master/Images/VBOX_4.png)
+------------------------------------------------------------------------
+
+![](https://github.com/dhakalanis/vagrant/blob/master/Images/VBOX_5.png)
+------------------------------------------------------------------------
+
+![](https://github.com/dhakalanis/vagrant/blob/master/Images/VBOX_6.png)
+------------------------------------------------------------------------
+
+![](https://github.com/dhakalanis/vagrant/blob/master/Images/Vagrant_1.png)
+------------------------------------------------------------------------
+
+![](https://github.com/dhakalanis/vagrant/blob/master/Images/Vagrant_2.png)
+------------------------------------------------------------------------
+
+![](https://github.com/dhakalanis/vagrant/blob/master/Images/Vagrant_3.png)
+------------------------------------------------------------------------
+
+![](https://github.com/dhakalanis/vagrant/blob/master/Images/Vagrant_4.png)
+------------------------------------------------------------------------
+
 
 I'm using below versions. Below command is after installation:
 * VBOX:
@@ -127,7 +157,12 @@ dhakalweb                 running (virtualbox)
 This environment represents multiple VMs. The VMs are all listed
 above with their current state. For more information about a specific
 VM, run `vagrant status NAME`.
+```
 
+![](https://github.com/dhakalanis/vagrant/blob/master/Images/VBOX_7.png)
+------------------------------------------------------------------------
+
+```
 DhakalComputerName:Vagrant DhakalUserID$ vagrant ssh dhakal
 Welcome to Ubuntu 14.04.5 LTS (GNU/Linux 3.13.0-145-generic x86_64)
 
