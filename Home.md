@@ -30,7 +30,7 @@ Download below on your machine (In my case i used MAC OS X)
 
 #### VBOX:
 
-![](https://github.com/dhakalanis/vagrant/blob/master/Images/VBOX_1.png))
+![](https://github.com/dhakalanis/vagrant/blob/master/Images/VBOX_1.png)
 ------------------------------------------------------------------------
 
 ![](https://github.com/dhakalanis/vagrant/blob/master/Images/VBOX_2.png)
