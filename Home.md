@@ -29,7 +29,7 @@ Download below on your machine (In my case i used MAC OS X)
 * Vagrant: https://www.vagrantup.com/downloads.html 
 
 #### VBOX:
-![TEST](https://github.com/dhakalanis/vagrant/blob/master/Images/VBOX_1.png)
+![123](https://github.com/dhakalanis/vagrant/blob/master/Images/VBOX_1.png "TEST")
 
 I'm using below versions. Below command is after installation:
 * VBOX:
